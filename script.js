@@ -30,16 +30,6 @@ const PROJECTS = [
         repo: 'https://github.com/RamCupido/sistema-reservas-coworking',
         demo: '',
     },
-    {
-        title: 'Plataforma de reserva de restaurantes',
-        description:
-            'Sistema para gestionar reservas en restaurantes, diseñado con un enfoque en la arquitectura de software.',
-        image: 'https://cdn.pixabay.com/photo/2016/11/18/22/21/restaurant-1837150_1280.jpg',
-        category: 'Backend',
-        tech: ['Arquitectura de software'],
-        repo: 'https://github.com/RamCupido/RestaurantesArquitectura',
-        demo: '',
-    },
 ];
 
 /* Roles que se escriben en el hero */
@@ -259,15 +249,6 @@ $('#copyEmail').addEventListener('click', async () => {
     } catch {
         showToast(email);
     }
-});
-
-/* =========================================================
-   "Descargar CV": abre el diálogo de impresión (Guardar como PDF)
-   con una hoja de estilos optimizada para papel.
-   ========================================================= */
-$('#downloadCv').addEventListener('click', () => {
-    $$('.reveal').forEach((el) => el.classList.add('visible'));
-    window.print();
 });
 
 $('#year').textContent = new Date().getFullYear();
